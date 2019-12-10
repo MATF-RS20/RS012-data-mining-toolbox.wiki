@@ -11,4 +11,4 @@
 * dodati funkcionalnost nekom čvoru za data mining (neki algoritam klasfikacije/klasterovanja)
 * napraviti GUI za implementirane klase
 
-- slike će biti kačene kada se napravi GUI
+__slike će biti kačene kada se napravi GUI

@@ -1,12 +1,14 @@
-# Prvi izvestaj:
+# Prvi izveštaj:
 
-##  Uradjeno:
+##  Urađeno:
 * implementiran kostur klase za tip podataka
-* implementiran kostur klase cvor koja predstavlja osnovnu gradivnu jedinicu toka
+* implementiran kostur klase Node koja predstavlja osnovnu gradivnu jedinicu toka
 
 ##  Plan za dalje:
 * implementirati metode za klase Node i DataTable
-* implementirati klasu Stream koja predstavlja tok cvorova
+* implementirati klasu Stream koja predstavlja tok čvorova
 * implementirati klasu za unos podataka (SourceNode)
-* dodati funkcionalnost nekom cvoru za data mining (neki algoritam klasfikacije/klasterovanja)
+* dodati funkcionalnost nekom čvoru za data mining (neki algoritam klasfikacije/klasterovanja)
 * napraviti GUI za implementirane klase
+
+- slike će biti kačene kada se napravi GUI

@@ -1,5 +1,3 @@
-# Prvi izveštaj:
-
 ##  Urađeno:
 * implementiran kostur klase za tip podataka
 * implementiran kostur klase Node koja predstavlja osnovnu gradivnu jedinicu toka

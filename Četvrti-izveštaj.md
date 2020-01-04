@@ -3,7 +3,7 @@
 * Dodata ciljna promenljiva u klasu LinearRegression
 * Implementirana klasa DecisionTree
 * Implementiran grafički interfejs: klasa MainWindow, callback funkcije za dugmiće, QgraphicsScene za glavni tok itd.
-* Implemetirane funkcije za detekciju odabrane kategorije algoritama u okviru GUI-ja, funkcija za iscrtavanje čvorova na sceni sa mogućnošću pomeranja i selektovanja istih, funkcija za dodavanje čvorova u glavni tok na osnovu odabranih algoritama putem GUI-ja
+* Implemetirane funkcije za detekciju odabrane kategorije algoritama u okviru GUI-a, funkcija za iscrtavanje čvorova na sceni sa mogućnošću pomeranja i selektovanja istih, funkcija za dodavanje čvorova u glavni tok na osnovu odabranih algoritama putem GUI-a
 * Implementirani StatisticsNode, NormalizationNode i PartitionNode (nije testiran)
 
 ## Plan za dalje:

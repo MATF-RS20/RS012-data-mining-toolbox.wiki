@@ -9,4 +9,5 @@
 * Implementirati GUI
 * Smanjiti zavisnost ako je moguće između klasa DataTable i SourceNode
 
+Skica GUI-a:
 ![](https://github.com/MATF-RS20/RS012-data-mining-toolbox/blob/master/screenshots/gui_predpremijera.png)

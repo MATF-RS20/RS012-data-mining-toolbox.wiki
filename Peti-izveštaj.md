@@ -3,10 +3,8 @@
 * Omogućeno biranje parametara algoritama
 * Implementiran FilterNode
 * Omogućeno povezivanje čvorova na sceni
-* Interakcija sa iscrtanim čvorovima:
-* Menjanje parametara čvorova na sceni
-* Pregled tabele podataka i ispisa svakog čvora na sceni
-* dodatne opcije u okviru interfejsa
+* Omogućeno menjanje parametara čvorova na sceni
+* Omogućen pregled tabele podataka i ispisa svakog čvora na sceni
 
 ## Uraditi:
 * Refaktorisati kod
